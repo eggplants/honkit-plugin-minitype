@@ -1,0 +1,53 @@
+[plugins]
+# https://github.com/voidzero-dev/vite-plus/issues/943
+vite-plus = "https://github.com/markmals/mise-vite-plus"
+
+[settings]
+minimum_release_age = "7d"
+
+[settings.github]
+use_git_credentials = true
+
+[tools]
+claude = "latest"
+gh = "latest"
+ghalint = "latest"
+node = "24"
+pinact = "latest"
+pnpm = "12"
+usage = "latest"
+vite-plus = "latest"
+
+[tasks.init]
+description = "Install dependencies"
+run = ["pnpm install", "mise generate git-pre-commit -w"]
+
+[tasks.test]
+description = "Build the plugin, then run the unit tests and the HonKit build of the fixture book"
+run = "vpr test"
+
+[tasks.demo]
+description = "Build the fixture book into _book/ to look at the PDF"
+run = "vpr build:demo"
+
+[tasks.ghalint]
+description = "Lint the GitHub Actions workflows"
+run = "ghalint run"
+
+[tasks.knip]
+description = "Find unused files, exports and dependencies"
+run = "vpx knip"
+
+[tasks.vp-check-fix]
+description = "Format, lint and type check, fixing what can be fixed"
+run = "vpr check --fix"
+
+[tasks.pin]
+description = "Update the pinned action digests"
+depends = ["pinact"]
+
+[tasks.pinact]
+run = "pinact run -u -min-age 7"
+
+[tasks.pre-commit]
+depends = ["ghalint", "vp-check-fix", "knip"]
