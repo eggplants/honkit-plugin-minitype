@@ -2,11 +2,13 @@
 
 [![NPM Version](https://img.shields.io/npm/v/honkit-plugin-minitype)](https://www.npmjs.com/package/honkit-plugin-minitype) [![CI](https://github.com/eggplants/honkit-plugin-minitype/actions/workflows/ci.yaml/badge.svg)](https://github.com/eggplants/honkit-plugin-minitype/actions/workflows/ci.yaml)
 
-[minitype](https://typeset.jp) により PDF を生成しダウンロードボタンを追加する [HonKit](https://honkit.netlify.app/) プラグイン
+[minitype](https://typeset.jp) により PDF を生成しダウンロードボタンを追加する [HonKit](https://honkit.netlify.app/) プラグイン。
 
-> [!IMPORTANT]
-> [`@minitype/minitype`](https://www.npmjs.com/package/@minitype/minitype) は [PolyForm Noncommercial 1.0.0](https://github.com/PolyForm-Project/PolyForm-Noncommercial) であり、商用利用には [minitype の作者への問い合わせ](https://typeset.jp/contact/)が必要。
-> 生成した PDF はライセンス対象外。
+## 注意
+
+[`@minitype/minitype`](https://www.npmjs.com/package/@minitype/minitype) は [PolyForm Noncommercial 1.0.0](https://github.com/PolyForm-Project/PolyForm-Noncommercial) であり、商用利用には [minitype の作者への問い合わせ](https://typeset.jp/contact/)が必要。
+
+生成した PDF はライセンス対象外。
 
 ## 使い方
 
