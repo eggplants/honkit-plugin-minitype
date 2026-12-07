@@ -1,0 +1,29 @@
+{
+  "language": "en_US",
+  "words": [
+    "gitbook",
+    "ghalint",
+    "honkit",
+    "minitype",
+    "oxfmt",
+    "oxlint",
+    "pinact",
+    "voidzero",
+    "webpro"
+  ],
+  "dictionaries": [
+    "companies",
+    "css",
+    "html",
+    "markdown",
+    "misc",
+    "npm",
+    "softwareTerms",
+    "useCompounds"
+  ],
+  "ignorePaths": [".gitignore", "cspell.json", "pnpm-lock.yaml", "test/fixtures"],
+  "features": {
+    "weighted-suggestions": true
+  },
+  "useGitignore": true
+}

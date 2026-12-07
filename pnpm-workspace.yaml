@@ -1,0 +1,19 @@
+# minitype keeps its font cache in SQLite, so better-sqlite3 has to run its install script
+allowBuilds:
+  better-sqlite3: true
+# Nothing newer than this is installed, as with minimum_release_age in mise.toml
+minimumReleaseAge: 10080
+catalog:
+  vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
+  vitest: 5.1.1
+  vite-plus: ^1.8.0
+overrides:
+  vite: "catalog:"
+  vitest: "catalog:"
+peerDependencyRules:
+  allowAny:
+    - vite
+    - vitest
+  allowedVersions:
+    vite: "*"
+    vitest: "*"

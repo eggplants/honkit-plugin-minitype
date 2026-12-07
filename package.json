@@ -1,0 +1,96 @@
+{
+  "name": "honkit-plugin-minitype",
+  "version": "0.0.0",
+  "private": true,
+  "description": "HonKit plugin that typesets a book into a PDF with minitype and links it from the site",
+  "keywords": [
+    "gitbook-plugin",
+    "honkit",
+    "honkit-plugin",
+    "japanese",
+    "minitype",
+    "pdf",
+    "typesetting"
+  ],
+  "homepage": "https://github.com/eggplants/honkit-plugin-minitype#readme",
+  "bugs": "https://github.com/eggplants/honkit-plugin-minitype/issues",
+  "license": "MIT",
+  "author": "eggplants",
+  "repository": "github:eggplants/honkit-plugin-minitype",
+  "files": [
+    "assets",
+    "dist"
+  ],
+  "type": "module",
+  "main": "dist/index.cjs",
+  "scripts": {
+    "build": "vp pack",
+    "build:demo": "vp pack && node scripts/build-fixture.ts",
+    "check": "vp check",
+    "prepack": "vp pack",
+    "test": "vp test"
+  },
+  "dependencies": {
+    "@minitype/minitype": "^0.2.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "lowlight": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "honkit": "^8.1.0",
+    "knip": "^6.49.0",
+    "typescript": "~7.0.2",
+    "vite": "catalog:",
+    "vite-plus": "catalog:",
+    "vitest": "catalog:"
+  },
+  "engines": {
+    "honkit": ">=6.0.0",
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@12.16.1",
+  "gitbook": {
+    "properties": {
+      "languages": {
+        "type": "array",
+        "title": "Language books to typeset when the book is multilingual",
+        "items": {
+          "type": "string"
+        },
+        "default": [
+          "ja"
+        ]
+      },
+      "filename": {
+        "type": "string",
+        "title": "Name of the PDF written next to index.html",
+        "default": "book.pdf"
+      },
+      "size": {
+        "type": "string",
+        "title": "Paper size: A3 to A6 or B3 to B6",
+        "default": "A5"
+      },
+      "fontSize": {
+        "type": "number",
+        "title": "Body text size in pt",
+        "default": 9
+      },
+      "cover": {
+        "type": "boolean",
+        "title": "Put a cover with the title, description and author on the first page",
+        "default": true
+      },
+      "toc": {
+        "type": "boolean",
+        "title": "Put a table of contents after the cover",
+        "default": true
+      },
+      "button": {
+        "type": "boolean",
+        "title": "Add a download button for the PDF to the toolbar",
+        "default": true
+      }
+    }
+  }
+}

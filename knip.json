@@ -1,0 +1,6 @@
+{
+  "entry": ["src/index.ts", "src/worker.ts", "assets/minitype.js", "test/**/*.test.ts"],
+  "project": ["src/**/*.ts", "assets/**/*.js", "scripts/**/*.ts", "test/**/*.ts"],
+  "ignoreDependencies": ["honkit"],
+  "ignoreUnresolved": ["./worker.mjs"]
+}

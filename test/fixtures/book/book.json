@@ -1,0 +1,10 @@
+{
+  "title": "Fixture book",
+  "language": "en",
+  "plugins": ["minitype"],
+  "pluginsConfig": {
+    "minitype": {
+      "size": "A5"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <style>
+    .box{fill:#eef4ff;stroke:#3f7bdc;stroke-width:2}
+    .t{font-family:"Hiragino Sans","Noto Sans JP",sans-serif;font-size:16px;fill:#333}
+  </style>
+  <rect class="box" x="10" y="10" width="300" height="30" rx="6"/>
+  <rect class="box" x="10" y="50" width="300" height="30" rx="6"/>
+  <rect class="box" x="10" y="90" width="300" height="24" rx="6"/>
+  <text class="t" x="24" y="31">外から操作する入り口</text>
+  <text class="t" x="24" y="71">コア</text>
+  <text class="t" x="24" y="109">モジュール</text>
+</svg>
