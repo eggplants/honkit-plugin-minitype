@@ -1,6 +1,6 @@
 # honkit-plugin-minitype
 
-[![CI](https://github.com/eggplants/honkit-plugin-minitype/actions/workflows/ci.yaml/badge.svg)](https://github.com/eggplants/honkit-plugin-minitype/actions/workflows/ci.yaml)
+[![NPM Version](https://img.shields.io/npm/v/honkit-plugin-minitype)](https://www.npmjs.com/package/honkit-plugin-minitype) [![CI](https://github.com/eggplants/honkit-plugin-minitype/actions/workflows/ci.yaml/badge.svg)](https://github.com/eggplants/honkit-plugin-minitype/actions/workflows/ci.yaml)
 
 [minitype](https://typeset.jp) により PDF を生成しダウンロードボタンを追加する [HonKit](https://honkit.netlify.app/) プラグイン
 

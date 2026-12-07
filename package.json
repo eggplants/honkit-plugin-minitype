@@ -1,6 +1,6 @@
 {
   "name": "honkit-plugin-minitype",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "HonKit plugin that typesets a book into a PDF with minitype and links it from the site",
   "keywords": [
     "gitbook-plugin",
