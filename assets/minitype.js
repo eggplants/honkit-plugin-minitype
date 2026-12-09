@@ -16,7 +16,13 @@ require(['gitbook'], gitbook => {
         event.preventDefault()
         const link = document.createElement('a')
         link.href = new URL(pdf, gitbook.state.root).href
-        link.download = pdf
+        if (navigator.pdfViewerEnabled) {
+          // The browser can show a PDF itself: open it in a new tab, keeping the book.
+          link.target = '_blank'
+          link.rel = 'noopener'
+        } else {
+          link.download = pdf
+        }
         link.click()
       },
     })
