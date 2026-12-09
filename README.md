@@ -2,7 +2,7 @@
 
 [![NPM Version](https://img.shields.io/npm/v/honkit-plugin-minitype)](https://www.npmjs.com/package/honkit-plugin-minitype) [![CI](https://github.com/eggplants/honkit-plugin-minitype/actions/workflows/ci.yaml/badge.svg)](https://github.com/eggplants/honkit-plugin-minitype/actions/workflows/ci.yaml)
 
-[minitype](https://typeset.jp) により PDF を生成しダウンロードボタンを追加する [HonKit](https://honkit.netlify.app/) プラグイン。
+[minitype](https://typeset.jp) で PDF を生成しダウンロードボタンを追加する [HonKit](https://honkit.netlify.app/) プラグイン
 
 ## 注意
 
@@ -42,7 +42,9 @@ pnpm approve-builds better-sqlite3
 | `fontSize`  | `9`          | 本文の大きさ（pt）            |
 | `cover`     | `true`       | タイトル・説明・著者の表紙    |
 | `toc`       | `true`       | 目次                          |
-| `button`    | `true`       | ツールバーに PDF ボタンを出す |
+| `button`    | `true`       | ツールバーに PDF ボタンを表示 |
+
+PDF ボタンは、ブラウザが PDF を表示できる場合新しいタブで PDF を開き、できない場合はダウンロードする。
 
 `honkit serve` は変更毎に PDF を生成するが、 `MINITYPE_PDF=0` で抑制可能。
 
