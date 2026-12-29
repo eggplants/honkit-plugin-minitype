@@ -16,7 +16,12 @@ vp test               # builds the plugin first (test/global-setup.ts), then uni
 pnpm build:demo       # build the plugin and the fixture book (default _book/) to look at the PDF
 mise run ghalint      # lint GitHub Actions workflows (ghalint)
 mise run pre-commit   # ghalint + vp check --fix + knip
+
+mise run renovate-validate  # check .github/renovate.json
+mise run renovate-dry-run   # report what Renovate would raise, changing nothing
 ```
+
+Renovate (`.github/renovate.json`) raises the action digests and the tools in `mise.toml` once a month, and refreshes `pnpm-lock.yaml` then; a range in `package.json` changes only when a release falls outside it. It leaves a tool set to `latest` alone, so `mise.toml` names a version for each.
 
 `vp check` must pass (0 errors, 0 warnings) before committing.
 
