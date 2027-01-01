@@ -35,7 +35,7 @@
     "lowlight": "^3.3.0"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
+    "@types/node": "^26.0.0",
     "honkit": "^8.1.0",
     "knip": "^6.49.0",
     "typescript": "~7.0.2",
