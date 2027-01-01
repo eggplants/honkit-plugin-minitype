@@ -12,7 +12,6 @@ use_git_credentials = true
 gh = "2.108.0"
 ghalint = "1.6.0"
 node = "26"
-pinact = "5.0.2"
 pnpm = "12"
 usage = "7.7.0"
 vite-plus = "1.12.0"
@@ -40,13 +39,6 @@ run = "vpx knip"
 [tasks.vp-check-fix]
 description = "Format, lint and type check, fixing what can be fixed"
 run = "vpr check --fix"
-
-[tasks.pin]
-description = "Update the pinned action digests"
-depends = ["pinact"]
-
-[tasks.pinact]
-run = "pinact run -u -min-age 7"
 
 [tasks.pre-commit]
 depends = ["ghalint", "vp-check-fix", "knip"]
