@@ -45,6 +45,8 @@ A HonKit plugin (`honkit-plugin-minitype`, config key `minitype`) that typesets 
 - Only the languages of lowlight's `common` set are known to minitype's code highlighting; any other language name stops the whole PDF. `src/convert.ts` falls back to `plaintext`.
 - `code` styles have no background or padding: wrap the block in a `box` (`codeBoxStyle`).
 - The fonts that come with minitype lack many symbols (`✔`, `⎈`, braille); they are reported as `missing-glyph` diagnostics.
+- `vite-plus` and the `vite` alias in the catalog of `pnpm-workspace.yaml` are one release: `npm view vite-plus@<version> dependencies.vite` names the alias. With one moved and not the other, `vp pack` (so `vp test` too) stops with `Expected @voidzero-dev/vite-plus-core@…, but found …`. Both are exact, so Renovate moves them in one pull request and refreshing the lockfile moves neither. A pull request that moves only one (a security update does) is put right with `vp migrate --no-interactive` on its branch; take out the `minimumReleaseAgeExclude` it adds to `pnpm-workspace.yaml`.
+- Tests import from `vite-plus/test`, not `vitest`: Vitest comes with `vite-plus` and is not a dependency of its own. `knip.json` ignores `vite` (only the alias needs it) and `@vitest/coverage-v8` (named by `test.coverage` in `vite.config.ts`, not installed, so `vp test --coverage` does not run).
 
 ## Dependencies and license
 

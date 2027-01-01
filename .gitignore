@@ -28,6 +28,7 @@ dist
 .claude/worktrees/
 
 coverage/
+.vitest/
 
 # HonKit output
 _book/
