@@ -9,12 +9,9 @@ minimum_release_age = "7d"
 use_git_credentials = true
 
 [tools]
-claude = "2.1.358"
 gh = "2.108.0"
 ghalint = "1.6.0"
 node = "26"
-# https://github.com/yarnpkg/berry/issues/7182
-"npm:renovate" = { version = "45.52.1", trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
 pinact = "5.0.2"
 pnpm = "12"
 usage = "7.7.0"
@@ -53,13 +50,3 @@ run = "pinact run -u -min-age 7"
 
 [tasks.pre-commit]
 depends = ["ghalint", "vp-check-fix", "knip"]
-
-[tasks.renovate-validate]
-description = "Validate .github/renovate.json"
-run = "renovate-config-validator --strict"
-env = { RENOVATE_X_IGNORE_RE2 = "true" }
-
-[tasks.renovate-dry-run]
-description = "Report what Renovate would raise, changing nothing"
-run = "renovate --platform=local --report-type=logging"
-env = { RENOVATE_X_IGNORE_RE2 = "true" }
