@@ -9,12 +9,12 @@ minimum_release_age = "7d"
 use_git_credentials = true
 
 [tools]
-claude = "2.1.354"
+claude = "2.1.358"
 gh = "2.108.0"
 ghalint = "1.6.0"
 node = "24"
 # https://github.com/yarnpkg/berry/issues/7182
-"npm:renovate" = { version = "45.47.1", trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
+"npm:renovate" = { version = "45.52.0", trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
 pinact = "5.0.2"
 pnpm = "12"
 usage = "7.7.0"
