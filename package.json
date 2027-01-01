@@ -30,7 +30,7 @@
     "test": "vp test"
   },
   "dependencies": {
-    "@minitype/minitype": "^0.2.0",
+    "@minitype/minitype": "^0.3.0",
     "@resvg/resvg-js": "^2.6.2",
     "lowlight": "^3.3.0"
   },
@@ -38,7 +38,7 @@
     "@types/node": "^26.0.0",
     "honkit": "^8.1.0",
     "knip": "^6.49.0",
-    "typescript": "~7.0.2",
+    "typescript": "~7.1.0",
     "vite": "catalog:",
     "vite-plus": "catalog:"
   },
@@ -46,7 +46,7 @@
     "honkit": ">=6.0.0",
     "node": ">=22"
   },
-  "packageManager": "pnpm@12.16.1",
+  "packageManager": "pnpm@12.31.0",
   "gitbook": {
     "properties": {
       "languages": {
