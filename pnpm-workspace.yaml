@@ -17,3 +17,6 @@ peerDependencyRules:
   allowedVersions:
     vite: "*"
     vitest: "*"
+minimumReleaseAgeExclude:
+  # Renovate security update: vite-plus@1.12.0
+  - vite-plus@1.12.0
